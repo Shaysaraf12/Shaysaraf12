@@ -1,16 +1,56 @@
-## Hi there 👋
+# Shay Saraf
 
-<!--
-**Shaysaraf12/Shaysaraf12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Sc. Computer Science Graduate | Software Development | Data Science & AI**
 
-Here are some ideas to get you started:
+I'm a passionate Computer Science graduate who enjoys solving complex problems, building software, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main interests are Backend Development, Embedded Systems, Machine Learning, and Artificial Intelligence.
+
+---
+
+## Featured Projects
+
+### [Movies Website](https://github.com/Shaysaraf12/MoviesWebsite)
+A movie rental management system featuring RESTful APIs, user management, rental operations, and database integration.
+
+`C#` `ASP.NET Core` `SQL Server` `REST API`
+
+### [News Website](https://github.com/Shaysaraf12/NewsSite)
+An interactive news platform featuring article management, user comments, voting, notifications, and voice search.
+
+`C#` `ASP.NET Core` `Firebase` `REST API`
+
+### [Reinforcement Learning Escape Room](https://github.com/Shaysaraf12/Game)
+An escape-room-inspired game developed as part of a Reinforcement Learning course, featuring intelligent agents, reward-based learning, and decision-making algorithms.
+
+`Python` `Reinforcement Learning` `Q-Learning` `Dynamic Programming`
+
+### [Tic Tac Toe](https://github.com/roeerozenstein/RinaProject)
+An interactive Tic Tac Toe game developed as a collaborative programming project.
+
+`Game Development` `Algorithms` `Software Development`
+
+### Flower Classification
+A computer vision project focused on classifying flower species using deep learning and image recognition techniques.
+
+`Python` `Deep Learning` `Computer Vision` `Image Classification`
+
+---
+
+## Tech Stack
+
+**Languages:** C • C++ • Python • Java • C# • TypeScript • JavaScript • SQL
+
+**Backend:** ASP.NET Core • Node.js • Express
+
+**AI & Machine Learning:** PyTorch • TensorFlow • CNNs • Reinforcement Learning
+
+**Tools:** Git • Linux • AWS • SQL Server • Visual Studio • VS Code
+
+---
+
+## Connect With Me
+
+[GitHub](https://github.com/Shaysaraf12) | [LinkedIn](https://www.linkedin.com/in/shay-saraf-/)
+
+*Always learning, building, and improving.*
