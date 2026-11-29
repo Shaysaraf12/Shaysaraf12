@@ -30,10 +30,10 @@ An interactive Tic Tac Toe game developed as a collaborative programming project
 
 `Game Development` `Algorithms` `Software Development`
 
-### Flower Classification
-A computer vision project focused on classifying flower species using deep learning and image recognition techniques.
+### [Camera Pipeline Simulator](https://github.com/Shaysaraf12/Camera-Pipeline-Simulator)
+A multi-threaded camera pipeline simulator featuring real-time video processing, frame management, thread-safe queues, and performance monitoring with FPS and latency metrics.
 
-`Python` `Deep Learning` `Computer Vision` `Image Classification`
+`C++` `OpenCV` `Multithreading` `Thread Synchronization` `Performance Monitoring`
 
 ---
 
