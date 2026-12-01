@@ -15,6 +15,11 @@ A full-stack movie review site featuring user authentication, movie ratings and 
 
 `React` `Node.js` `Express` `PostgreSQL` `Prisma` `REST API`
 
+### [HowItWorks](https://github.com/Shaysaraf12/HowItWorks)
+A full-stack learning site in Hebrew that helps older adults use everyday technology through illustrated, step-by-step guides. Features user authentication, saved progress, adjustable text size, an admin area with image uploads, and automated API tests.
+
+`React` `Node.js` `Express` `MongoDB` `Mongoose` `REST API`
+
 ### [News Website](https://github.com/Shaysaraf12/NewsSite)
 An interactive news platform featuring article management, user comments, voting, notifications, and voice search.
 
