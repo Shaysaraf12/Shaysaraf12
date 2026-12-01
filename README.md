@@ -35,6 +35,11 @@ A multi-threaded camera pipeline simulator featuring real-time video processing,
 
 `C++` `OpenCV` `Multithreading` `Thread Synchronization` `Performance Monitoring`
 
+### [MyMovie](https://github.com/Shaysaraf12/MyMovie)
+A full-stack movie review site featuring user authentication, movie ratings and reviews, a profanity filter, and anti-spam limits, with automated tests and CI.
+
+`React` `Node.js` `Express` `PostgreSQL` `Prisma` `REST API`
+
 ---
 
 ## Tech Stack
