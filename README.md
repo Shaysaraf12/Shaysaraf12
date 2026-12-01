@@ -26,9 +26,9 @@ An interactive news platform featuring article management, user comments, voting
 `C#` `ASP.NET Core` `Firebase` `REST API`
 
 ### [Reinforcement Learning Escape Room](https://github.com/Shaysaraf12/Game)
-An escape-room-inspired game developed as part of a Reinforcement Learning course, featuring intelligent agents, reward-based learning, and decision-making algorithms.
+An escape-room game that simulates how an agent learns through rewards and penalties, developed as part of a Reinforcement Learning course. Each of its four rooms is solved by a different algorithm: Dynamic Programming, SARSA, Q-Learning, and Deep Q-Network (DQN).
 
-`Python` `Reinforcement Learning` `Q-Learning` `Dynamic Programming`
+`Python` `Pygame` `PyTorch` `Reinforcement Learning` `Dynamic Programming` `SARSA` `Q-Learning` `DQN`
 
 ### [Tic Tac Toe](https://github.com/roeerozenstein/RinaProject)
 An interactive Tic Tac Toe game developed as a collaborative programming project.
@@ -48,9 +48,11 @@ A multi-threaded camera pipeline simulator featuring real-time video processing,
 
 **Backend:** ASP.NET Core • Node.js • Express
 
+**Frontend:** React
+
 **AI & Machine Learning:** PyTorch • TensorFlow • CNNs • Reinforcement Learning
 
-**Tools:** Git • Linux • AWS • SQL Server • Visual Studio • VS Code
+**Tools:** Git • Linux • AWS • SQL Server • MongoDB • Visual Studio • VS Code
 
 ---
 
