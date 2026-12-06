@@ -30,10 +30,10 @@ An escape-room game that simulates how an agent learns through rewards and penal
 
 `Python` `Pygame` `PyTorch` `Reinforcement Learning` `Dynamic Programming` `SARSA` `Q-Learning` `DQN`
 
-### [Memory Manager](https://github.com/Shaysaraf12/MemoryManager) 🚧 *In Progress*
-A custom memory pool allocator in C++ built on a free-list design. It supports allocate, deallocate, and reallocate with memory alignment, plus switchable allocation strategies (First Fit, Best Fit, Worst Fit). It also tracks memory statistics: used and free memory, peak usage, metadata overhead, and fragmentation. Unit tests are written with Google Test.
+### [Memory Manager](https://github.com/Shaysaraf12/MemoryManager)
+A custom memory pool allocator in C++ built on a free-list design. It supports allocate, deallocate, and reallocate with memory alignment, plus switchable allocation strategies (First Fit, Best Fit, Worst Fit). It is thread-safe, and it tracks memory statistics: used and free memory, peak usage, metadata overhead, and fragmentation. A Qt GUI shows the pool live, block by block. Unit tests are written with Google Test, including a multi-threaded stress test.
 
-`C++17` `Memory Management` `Data Structures` `CMake` `Google Test`
+`C++17` `Memory Management` `Data Structures` `Multithreading` `Qt` `CMake` `Google Test`
 
 ### [Camera Pipeline Simulator](https://github.com/Shaysaraf12/Camera-Pipeline-Simulator)
 A multi-threaded camera pipeline simulator featuring real-time video processing, frame management, thread-safe queues, and performance monitoring with FPS and latency metrics.
