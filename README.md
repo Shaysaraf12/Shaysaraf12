@@ -15,11 +15,6 @@ A custom memory pool allocator in C++ built on a free-list design. It supports a
 
 `C++17` `Memory Management` `Data Structures` `Multithreading` `Qt` `CMake` `Google Test`
 
-### [STM32 Firmware Verification](https://github.com/Shaysaraf12/stm32-firmware-verification) — 🚧 *In progress*
-Bare-metal, register-level firmware for an STM32F4 (Cortex-M4) with no vendor HAL: custom startup code, interrupt-driven UART and a command-based test agent. A pytest framework boots the firmware in the Renode emulator and verifies it pre-silicon. I2C sensor driver and CI in progress.
-
-`C` `ARM Cortex-M4` `STM32` `Bare-metal` `UART` `I2C` `Interrupts` `Python` `pytest` `Renode`
-
 ### [Camera Pipeline Simulator](https://github.com/Shaysaraf12/Camera-Pipeline-Simulator)
 A multi-threaded camera pipeline simulator featuring real-time video processing, frame management, thread-safe queues, and performance monitoring with FPS and latency metrics.
 
@@ -44,6 +39,11 @@ An interactive news platform featuring article management, user comments, voting
 An escape-room game that simulates how an agent learns through rewards and penalties, developed as part of a Reinforcement Learning course. Each of its four rooms is solved by a different algorithm: Dynamic Programming, SARSA, Q-Learning, and Deep Q-Network (DQN).
 
 `Python` `Pygame` `PyTorch` `Reinforcement Learning` `Dynamic Programming` `SARSA` `Q-Learning` `DQN`
+
+### [STM32 Firmware Verification](https://github.com/Shaysaraf12/stm32-firmware-verification) — 🚧 *In progress*
+Bare-metal, register-level firmware for an STM32F4 (Cortex-M4) with no vendor HAL: custom startup code, interrupt-driven UART and a command-based test agent. A pytest framework boots the firmware in the Renode emulator and verifies it pre-silicon. I2C sensor driver and CI in progress.
+
+`C` `ARM Cortex-M4` `STM32` `Bare-metal` `UART` `I2C` `Interrupts` `Python` `pytest` `Renode`
 
 ---
 
