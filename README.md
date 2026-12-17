@@ -40,8 +40,8 @@ An escape-room game that simulates how an agent learns through rewards and penal
 
 `Python` `Pygame` `PyTorch` `Reinforcement Learning` `Dynamic Programming` `SARSA` `Q-Learning` `DQN`
 
-### [STM32 Firmware Verification](https://github.com/Shaysaraf12/stm32-firmware-verification) — 🚧 *In progress*
-Bare-metal, register-level firmware for an STM32F4 (Cortex-M4) with no vendor HAL: custom startup code, interrupt-driven UART and a command-based test agent. A pytest framework boots the firmware in the Renode emulator and verifies it pre-silicon. I2C sensor driver and CI in progress.
+### [STM32 Firmware Verification](https://github.com/Shaysaraf12/stm32-firmware-verification)
+Bare-metal, register-level firmware for an STM32F4 (Cortex-M4) with no vendor HAL: custom startup code, interrupt-driven UART, an I2C sensor driver with bus recovery and a command-based test agent. A pytest framework boots the firmware in the Renode emulator and verifies it pre-silicon, in GitHub Actions CI.
 
 `C` `ARM Cortex-M4` `STM32` `Bare-metal` `UART` `I2C` `Interrupts` `Python` `pytest` `Renode`
 
