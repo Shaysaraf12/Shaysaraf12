@@ -25,10 +25,10 @@ A full-stack movie review site featuring user authentication, movie ratings and 
 
 `React` `Node.js` `Express` `PostgreSQL` `Prisma` `REST API`
 
-### [HowItWorks](https://github.com/Shaysaraf12/HowItWorks)
-A full-stack learning site in Hebrew that helps older adults use everyday technology through illustrated, step-by-step guides. Features user authentication, saved progress, adjustable text size, an admin area with image uploads, and automated API tests.
+### [Bit by Bit](https://github.com/Shaysaraf12/EmbeddedTrainer) — 🚧 *In progress*
+An interactive app in Hebrew for learning embedded development in C. Each lesson explains a topic and asks the learner to complete real C code, which is compiled with GCC, checked with unit tests and played back on a virtual board with registers and LEDs. Includes step-by-step hints and saved progress. Two of eight planned lessons are ready.
 
-`React` `Node.js` `Express` `MongoDB` `Mongoose` `REST API`
+`C#` `ASP.NET Core` `Blazor` `C` `GCC` `Unity Test` `Embedded`
 
 ### [News Website](https://github.com/Shaysaraf12/NewsSite)
 An interactive news platform featuring article management, user comments, voting, notifications, and voice search.
