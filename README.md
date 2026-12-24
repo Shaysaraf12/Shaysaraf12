@@ -26,7 +26,7 @@ A full-stack movie review site featuring user authentication, movie ratings and 
 `React` `Node.js` `Express` `PostgreSQL` `Prisma` `REST API`
 
 ### [Bit by Bit](https://github.com/Shaysaraf12/EmbeddedTrainer) — 🚧 *In progress*
-An interactive app in Hebrew for learning embedded development in C. Each lesson explains a topic and asks the learner to complete real C code, which is compiled with GCC, checked with unit tests and played back on a virtual board with registers and LEDs. Includes step-by-step hints and saved progress. Two of eight planned lessons are ready.
+An interactive learning app in Hebrew, built with Claude, that helps CS graduates get hands-on practice in the topics they need to strengthen, learning as they code. The first track covers embedded C in eight lessons, from bit operations and GPIO to interrupts, UART, I2C and a task scheduler. Each lesson explains one topic in short steps with self-check questions, then asks the learner to complete real C code. The code is compiled with GCC, checked with unit tests and played back on a virtual board with registers, LEDs and signal graphs. An operating-systems track is planned next.
 
 `C#` `ASP.NET Core` `Blazor` `C` `GCC` `Unity Test` `Embedded`
 
