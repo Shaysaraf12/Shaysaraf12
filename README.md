@@ -26,9 +26,9 @@ A full-stack movie review site featuring user authentication, movie ratings and 
 `React` `Node.js` `Express` `PostgreSQL` `Prisma` `REST API`
 
 ### [Bit by Bit](https://github.com/Shaysaraf12/EmbeddedTrainer) — 🚧 *In progress*
-An interactive learning app in Hebrew, built with Claude, that helps CS graduates get hands-on practice in the topics they need to strengthen, learning as they code. The first track covers embedded C in eight lessons, from bit operations and GPIO to interrupts, UART, I2C and a task scheduler. Each lesson explains one topic in short steps with self-check questions, then asks the learner to complete real C code. The code is compiled with GCC, checked with unit tests and played back on a virtual board with registers, LEDs and signal graphs. An operating-systems track is planned next.
+An interactive learning app in Hebrew, built with Claude, that helps CS graduates get hands-on practice in topics they need to strengthen. Tracks: embedded C, operating systems and C++ interview questions. Code is compiled with GCC, checked with unit tests and shown on a virtual board.
 
-`C#` `ASP.NET Core` `Blazor` `C` `GCC` `Unity Test` `Embedded`
+`C#` `ASP.NET Core` `Blazor` `C` `C++` `GCC` `Unity Test` `Embedded`
 
 ### [News Website](https://github.com/Shaysaraf12/NewsSite)
 An interactive news platform featuring article management, user comments, voting, notifications, and voice search.
